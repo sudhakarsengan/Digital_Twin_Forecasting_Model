@@ -326,7 +326,7 @@ The repository is intended to provide the supplied synthetic datasets, original 
 
 ## 15. Citation
 
-Almngoshi, H. Z.; Sengan, S.; Jumaev, N.; Mamadiyarov, Z.; Zunnunova, K.; Gulomov, D.; Alsarhan, Y. *Urban Carbon Lock-In Driven by Built-Environment Development and Infrastructure Inertia Using a Digital-Twin Forecasting Model to Evaluate Low-Carbon Retrofit Pathways and Co-Benefits*. Manuscript CF-2026-196, Carbon Footprints (submitted). Replace with final bibliographic details and DOI when available.
+Almngoshi, H. Z.; Sengan, S.; Jumaev, N.; Mamadiyarov, Z.; Zunnunova, K.; Gulomov, D.; Alsarhan, Y. *Urban Carbon Lock-In Driven by Built-Environment Development and Infrastructure Inertia Using a Digital-Twin Forecasting Model to Evaluate Low-Carbon Retrofit Pathways and Co-Benefits*. 
 
 ## 16. License and contact
 
