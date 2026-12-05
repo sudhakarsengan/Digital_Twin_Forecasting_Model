@@ -1,0 +1,34 @@
+file,column,unit,description,source
+zones,zone_id,-,Zone identifier,PAPER (24 zones)
+zones,typology,-,Urban typology,PAPER (Table 1 zones) / ASSUMED (others)
+zones,area_km2,km2,Zone land area; total 320 km2,PAPER total / ASSUMED split
+zones,population_2024,persons,Residents,ASSUMED
+zones,income_per_capita_usd,USD/yr,Mean per-capita income,ASSUMED
+zones,floor_area_2024_m2,m2,"Built floor area, 2024",ASSUMED
+zones,carrying_capacity_ratio,-,F_max / F_2024,"PAPER (1.15, 1.80) / ASSUMED (1.35, 1.30)"
+zones,development_rate_k,1/yr,Logistic development rate,ASSUMED
+zones,embodied_carbon_eta_kg_m2,kgCO2e/m2,Embodied carbon intensity,PAPER values / ASSUMED mapping
+zones,emission_factor_kg_kwh,kgCO2e/kWh,Blended emission factor,ASSUMED
+zones,tariff_usd_kwh,USD/kWh,Retail energy tariff theta_z,ASSUMED
+zones,electricity_share,-,Electricity share of energy,ASSUMED
+zones,retrofit_readiness,0-1,Readiness score,GENERATED
+zones,adoption_midpoint_tau,year,Adoption midpoint tau_z,PAPER range 2027-2035 / GENERATED
+zones,beta_<measure>,-,"Max reduction fraction beta_m,z",PAPER base / ASSUMED typology multiplier
+zones,emissions_2024_kgco2e,kgCO2e/yr,Base-year inventory E_0; zones sum to 4.82 Mt,PAPER total / GENERATED split
+zones,energy_2024_kwh,kWh/yr,Base-year energy demand,GENERATED
+zones,pm25_baseline_ugm3,ug/m3,Baseline annual PM2.5,ASSUMED
+assets,asset_class,-,Asset type,ASSUMED
+assets,floor_or_service_area_m2,m2,Floor or served area,GENERATED
+assets,annual_energy_demand_kwh,kWh/yr,D_i in Eq. 3,GENERATED
+assets,emission_intensity_kgco2e_m2,kgCO2e/m2/yr,E_i in Eq. 2,GENERATED
+assets,construction_year,year,Year built,GENERATED
+assets,design_life_years,yr,Design service life,ASSUMED by class
+assets,replacement_cost_usd_m2,USD/m2,R_i in Eq. 2,ASSUMED by class
+zone_history,emissions_kgco2e,kgCO2e/yr,Annual emissions 2008-2023; 2024 total = 4.82 Mt,PAPER anchor / GENERATED
+zone_history,floor_area_m2,m2,Floor area (logistic),GENERATED
+zone_history,new_floor_area_m2,m2/yr,Annual new construction,GENERATED
+zone_history,built_volume_m3,m3,3D built volume (LiDAR-type),GENERATED
+zone_history,electricity_kwh,kWh/yr,Electricity demand,GENERATED
+zone_history,thermal_energy_kwh,kWh/yr,Thermal demand,GENERATED
+zone_history,total_energy_kwh,kWh/yr,Total energy demand,GENERATED
+zone_history,population,persons,Residents,GENERATED
